@@ -1,9 +1,9 @@
 const int signalPin = 3;
-const int receivePin = A0;
+const int receivePin = A1;
 int previousReading = 0;
 int reading;
 const float referenceVoltage = 1.1;
-float expectedVoltageInput = 0.6;
+float expectedVoltageInput = 0.2;
 
 float threshold = 1023*expectedVoltageInput/referenceVoltage;
 
